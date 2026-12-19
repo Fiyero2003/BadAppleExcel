@@ -1,4 +1,4 @@
-What you need: Excel, Python, and ffmpeg. Then run this python (inside cmd of course.) command: pip install opencv-python pywin32
+What you need: Excel, Python, and ffmpeg. Then run this python command (inside cmd of course.) command: pip install opencv-python pywin32
 
 How to run it: put your video in your Downloads folder, change the file name inside the script to match, and run it with Python. Excel opens by itself, so don't click inside it while it plays.
 
